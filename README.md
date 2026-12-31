@@ -2,14 +2,14 @@
 
 **Doc editor.** A TypeScript SDK for a pageless document editor built on [ProseMirror](https://prosemirror.net/). Range comments and operational-transform collaboration are first-class.
 
-[Documentation](https://ximing.github.io/deditor/) · [Live demo](https://ximing.github.io/deditor/demo/) · [npm](https://www.npmjs.com/package/@deditor/react)
+[Documentation](https://ximing.github.io/deditor/) · [Live demo](https://ximing.github.io/deditor/demo/) · [npm](https://www.npmjs.com/package/@deditor/react) · [Project overview (中文)](https://ximing.ren/works/deditor/)
 
 [![CI](https://github.com/ximing/deditor/actions/workflows/ci.yml/badge.svg)](https://github.com/ximing/deditor/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@deditor/core.svg)](https://www.npmjs.com/package/@deditor/core)
 
 ## Preview
 
-Pageless Docs chrome with a classic toolbar, document styles, and light / dark themes. Try the [live demo](https://ximing.github.io/deditor/demo/).
+Select a few words in the [live demo](https://ximing.github.io/deditor/demo/) and choose **Comment** in the floating toolbar. Insert a sentence before the selection and check which words the comment still points to.
 
 ![Deditor editor in light theme](docs/images/editor-light.png)
 
